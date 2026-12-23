@@ -1,0 +1,519 @@
+[
+ {
+  "id": "e01",
+  "group": "쉬운 말인지",
+  "ko": "은혜",
+  "vi": "ân điển (ơn Chúa cho không)",
+  "alts": [
+   {
+    "vi": "ân điển"
+   },
+   {
+    "vi": "ơn Chúa"
+   }
+  ],
+  "status": "검토",
+  "note": "처음 나올 때 괄호로 풀어 씀. 풀이가 자연스러운지.",
+  "note_vi": "Lần đầu có thêm phần giải nghĩa trong ngoặc. Học sinh lớp 9 có hiểu không? Giải nghĩa có tự nhiên không?",
+  "example_vi": "Đó là chia sẻ ân điển (ơn Chúa cho không).",
+  "example_ref": "1/4 청소년"
+ },
+ {
+  "id": "e02",
+  "group": "쉬운 말인지",
+  "ko": "소망",
+  "vi": "sự trông cậy",
+  "alts": [
+   {
+    "vi": "hy vọng"
+   },
+   {
+    "vi": "niềm hy vọng"
+   }
+  ],
+  "status": "검토",
+  "note": "성경 본문 표현을 따름. 학생이 ‘희망’으로 알아듣는지.",
+  "note_vi": "Kinh Thánh 1934 dùng “sự trông cậy”. Các em có hiểu là “hy vọng” không?",
+  "example_vi": "Đức tin và tình yêu thương ấy đến từ sự trông cậy để dành cho họ ở trên trời (câu 5).",
+  "example_ref": "1/4 청소년"
+ },
+ {
+  "id": "e03",
+  "group": "쉬운 말인지",
+  "ko": "열매를 맺다",
+  "vi": "ra trái",
+  "alts": [
+   {
+    "vi": "kết quả"
+   },
+   {
+    "vi": "sinh trái"
+   }
+  ],
+  "status": "검토",
+  "note": "1934역 ‘kết quả’를 쉽게 푼 말.",
+  "note_vi": "Chúng tôi dùng “ra trái” để giải nghĩa “kết quả” trong Kinh Thánh 1934. Có dễ hiểu không?",
+  "example_vi": "Đó là cách nói xưa, nghĩa là ra trái và lớn lên.",
+  "example_ref": "1/4 청소년"
+ },
+ {
+  "id": "e04",
+  "group": "쉬운 말인지",
+  "ko": "원어 설명 문장",
+  "vi": "Tiếng gốc cũng dùng chữ này",
+  "alts": [
+   {
+    "vi": "Trong nguyên ngữ cũng là từ này"
+   },
+   {
+    "vi": "Bản gốc cũng dùng từ này"
+   }
+  ],
+  "status": "검토",
+  "note": "어휘 풀이에 60번 넘게 나오는 문장이라 자연스러운지 중요함.",
+  "note_vi": "Câu này lặp lại nhiều lần trong phần Giải thích từ ngữ. Có tự nhiên và dễ hiểu không?",
+  "example_vi": "Tiếng gốc cũng dùng chữ này trong câu “sự tốt đẹp của Đức Giê-hô-va” (Thi-thiên 27:4).",
+  "example_ref": "1/1 청소년"
+ },
+ {
+  "id": "e05",
+  "group": "쉬운 말인지",
+  "ko": "긍휼·자비",
+  "vi": "thương xót",
+  "alts": [
+   {
+    "vi": "lòng thương xót"
+   },
+   {
+    "vi": "lòng thương"
+   }
+  ],
+  "status": "검토",
+  "note": "중3에게 쉬운지.",
+  "note_vi": "Từ này có dễ hiểu với lớp 9 không, hay cần giải thích thêm?",
+  "example_vi": "Ví dụ: Lạy Chúa, chúng con tạ ơn Ngài vì Ngài đã thương xót và làm cho tai họa ngừng lại.",
+  "example_ref": "1/26 청소년"
+ },
+ {
+  "id": "e06",
+  "group": "쉬운 말인지",
+  "ko": "생활",
+  "vi": "đời sống",
+  "alts": [
+   {
+    "vi": "cuộc sống"
+   },
+   {
+    "vi": "sinh hoạt hằng ngày"
+   }
+  ],
+  "status": "검토",
+  "note": "또래 말에 더 가까운 쪽.",
+  "note_vi": "Trong sách này “đời sống” và “cuộc sống”, từ nào gần với lời nói của các em hơn?",
+  "example_vi": "Xin cho lời nói và lựa chọn của con hôm nay đến từ đời sống bén rễ trong Ngài.",
+  "example_ref": "1/3 청소년"
+ },
+ {
+  "id": "e07",
+  "group": "쉬운 말인지",
+  "ko": "광야 세대",
+  "vi": "thế hệ ở đồng vắng",
+  "alts": [
+   {
+    "vi": "dân Y-sơ-ra-ên trong sa mạc"
+   }
+  ],
+  "status": "검토",
+  "note": "‘광야’가 통하는지.",
+  "note_vi": "Các em có hiểu “đồng vắng” là nơi hoang vắng, sa mạc không?",
+  "example_vi": "A Những người ở đồng vắng",
+  "example_ref": "1/6 청년"
+ },
+ {
+  "id": "e08",
+  "group": "쉬운 말인지",
+  "ko": "자기를 살피다",
+  "vi": "tự xét",
+  "alts": [
+   {
+    "vi": "xem lại chính mình"
+   },
+   {
+    "vi": "xét lại lòng mình"
+   }
+  ],
+  "status": "검토",
+  "note": "고전 11:28의 표현. 해설에서는 더 쉬운 말이 나은지.",
+  "note_vi": "Lấy từ I Cô-rinh-tô 11:28. Trong phần giải thích có cần đổi sang cách nói dễ hơn không?",
+  "example_vi": "Bài cũng khuyên mỗi người tự xét mình.",
+  "example_ref": "2/28 청소년"
+ },
+ {
+  "id": "e09",
+  "group": "교회 용어",
+  "ko": "주현절",
+  "vi": "Lễ Hiển Linh",
+  "alts": [
+   {
+    "vi": "Lễ Chúa Hiển Linh"
+   },
+   {
+    "vi": "Lễ Ba Vua"
+   }
+  ],
+  "status": "검토",
+  "note": "베트남 개신교회에서 쓰는 이름인지.",
+  "note_vi": "Hội Thánh Tin Lành Việt Nam có dùng tên này không? Tên nào quen thuộc hơn?",
+  "example_vi": "Hôm nay là Lễ Hiển Linh.",
+  "example_ref": "1/6 청소년"
+ },
+ {
+  "id": "e10",
+  "group": "교회 용어",
+  "ko": "재의 수요일",
+  "vi": "Thứ Tư Lễ Tro",
+  "alts": [
+   {
+    "vi": "Thứ Tư Tro"
+   }
+  ],
+  "status": "검토",
+  "note": "가톨릭 용어로만 들리는지.",
+  "note_vi": "Tên này có quen thuộc với Hội Thánh Tin Lành không? Có cần giải thích thêm không?",
+  "example_vi": "Hôm nay là Thứ Tư Lễ Tro, ngày bắt đầu Mùa Chay.",
+  "example_ref": "2/10 청소년"
+ },
+ {
+  "id": "e11",
+  "group": "교회 용어",
+  "ko": "사순절",
+  "vi": "Mùa Chay",
+  "alts": [
+   {
+    "vi": "Mùa Thương Khó"
+   }
+  ],
+  "status": "검토",
+  "note": "개신교에서 자연스러운 이름.",
+  "note_vi": "Trong Hội Thánh Tin Lành, “Mùa Chay” hay “Mùa Thương Khó” phù hợp hơn?",
+  "example_vi": "Hôm nay là Thứ Tư Lễ Tro, ngày bắt đầu Mùa Chay.",
+  "example_ref": "2/10 청소년"
+ },
+ {
+  "id": "e12",
+  "group": "교회 용어",
+  "ko": "성찬",
+  "vi": "Tiệc Thánh",
+  "alts": [
+   {
+    "vi": "bàn tiệc của Chúa"
+   },
+   {
+    "vi": "Lễ Tiệc Thánh"
+   }
+  ],
+  "status": "검토",
+  "note": "두 표현을 구별해 쓴 것이 헷갈리지 않는지.",
+  "note_vi": "Sách dùng “Tiệc Thánh” cho thánh lễ và “bàn tiệc của Chúa” cho hình ảnh bàn ăn. Có gây nhầm không?",
+  "example_vi": "Một bài giới thiệu chỉ viết: ‘Tiệc Thánh là lúc nhớ lại một chuyện đã qua.’ Hãy đọc câu 26 và cho biết cần viết thêm điều gì.",
+  "example_ref": "2/28 청년"
+ },
+ {
+  "id": "e13",
+  "group": "교회 용어",
+  "ko": "세례",
+  "vi": "phép báp-têm",
+  "alts": [
+   {
+    "vi": "chịu phép báp-têm"
+   },
+   {
+    "vi": "nhận phép báp-têm"
+   },
+   {
+    "vi": "lễ rửa tội"
+   }
+  ],
+  "status": "검토",
+  "note": "동사 짝(chịu/làm)이 자연스러운지.",
+  "note_vi": "Dùng “chịu phép báp-têm” và “làm phép báp-têm” có đúng và tự nhiên không?",
+  "example_vi": "Câu 12 nói phép báp-têm là được chôn và được sống lại với Đấng Christ.",
+  "example_ref": "1/3 청년"
+ },
+ {
+  "id": "e14",
+  "group": "교회 용어",
+  "ko": "성도",
+  "vi": "tín hữu",
+  "alts": [
+   {
+    "vi": "thánh đồ"
+   },
+   {
+    "vi": "anh chị em trong Hội Thánh"
+   }
+  ],
+  "status": "검토",
+  "note": "연령에 맞는지.",
+  "note_vi": "“tín hữu” có phù hợp với học sinh và thanh niên không?",
+  "example_vi": "Ở câu 16, ông xin một điều cụ thể cho các tín hữu.",
+  "example_ref": "1/2 청소년"
+ },
+ {
+  "id": "e15",
+  "group": "교회 용어",
+  "ko": "감사하다",
+  "vi": "tạ ơn",
+  "alts": [
+   {
+    "vi": "cảm tạ"
+   },
+   {
+    "vi": "cảm ơn"
+   }
+  ],
+  "status": "검토",
+  "note": "하나님께는 tạ ơn, 사람에게는 cảm ơn으로 통일.",
+  "note_vi": "Trong sách thống nhất dùng “tạ ơn” (với Chúa) và “cảm ơn” (với người). Có đúng không?",
+  "example_vi": "Kính lạy Đức Chúa Trời đời đời, chúng con tạ ơn Chúa vì Chúa là nơi ở của chúng con.",
+  "example_ref": "1/1 청년"
+ },
+ {
+  "id": "e16",
+  "group": "교회 용어",
+  "ko": "고백의 말",
+  "vi": "lời xưng nhận",
+  "alts": [
+   {
+    "vi": "lời tuyên xưng"
+   },
+   {
+    "vi": "lời xưng tội"
+   }
+  ],
+  "status": "검토",
+  "note": "‘죄 고백’으로 오해되지 않는지.",
+  "note_vi": "Khi nói về đức tin, “lời xưng nhận” có rõ nghĩa không? Có bị hiểu là “xưng tội” không?",
+  "example_vi": "Hãy đọc lời xưng nhận ở câu 10.",
+  "example_ref": "2/19 청소년"
+ },
+ {
+  "id": "e17",
+  "group": "교회 용어",
+  "ko": "동방 박사",
+  "vi": "các nhà thông thái phương Đông",
+  "alts": [
+   {
+    "vi": "các thầy bác sĩ"
+   },
+   {
+    "vi": "ba nhà thông thái"
+   }
+  ],
+  "status": "검토",
+  "note": "‘thầy bác sĩ’가 의사로 오해될까 봐 풀이함.",
+  "note_vi": "Kinh Thánh 1934 viết “thầy bác sĩ”. Chúng tôi giải nghĩa là “nhà thông thái” để các em khỏi hiểu là bác sĩ khám bệnh.",
+  "example_vi": "Ngày này nhắc chuyện các thầy bác sĩ, tức là các nhà thông thái phương Đông, đến gặp Hài Nhi Jêsus (Ma-thi-ơ 2:1–12).",
+  "example_ref": "1/6 청소년"
+ },
+ {
+  "id": "e18",
+  "group": "교회 용어",
+  "ko": "교제",
+  "vi": "thông công",
+  "alts": [
+   {
+    "vi": "hiệp một"
+   },
+   {
+    "vi": "sự kết nối trong Chúa"
+   }
+  ],
+  "status": "검토",
+  "note": "중3에게 쉬운지.",
+  "note_vi": "Từ này có dễ hiểu với lớp 9 không?",
+  "example_vi": "Tiếng gốc cũng dùng chữ này khi nói “sự thông công của anh em” (Công-vụ các Sứ-đồ 2:42).",
+  "example_ref": "1/30 청소년"
+ },
+ {
+  "id": "e19",
+  "group": "옛 성경 말",
+  "ko": "일꾼·종",
+  "vi": "kẻ giúp việc",
+  "alts": [
+   {
+    "vi": "người phục vụ"
+   },
+   {
+    "vi": "người giúp việc"
+   }
+  ],
+  "status": "검토",
+  "note": "‘가사 도우미’로 오해되지 않는지.",
+  "note_vi": "Kinh Thánh 1934 dùng “kẻ giúp việc”. Các em có hiểu là người làm việc nhà không? Phần giải thích đã đủ chưa?",
+  "example_vi": "/ kẻ giúp việc: người phục vụ, làm việc được giao.",
+  "example_ref": "1/4 청소년"
+ },
+ {
+  "id": "e20",
+  "group": "옛 성경 말",
+  "ko": "열매 맺고 자라다",
+  "vi": "kết quả và tấn bộ",
+  "alts": [
+   {
+    "vi": "ra trái và lớn lên"
+   }
+  ],
+  "status": "검토",
+  "note": "옛말 풀이가 맞는지(골 1:6).",
+  "note_vi": "“kết quả”, “tấn bộ” là chữ cũ. Phần giải nghĩa “ra trái và lớn lên” có đúng không?",
+  "example_vi": "Câu 6 nói Tin Lành “kết quả và tấn bộ”.",
+  "example_ref": "1/4 청소년"
+ },
+ {
+  "id": "e21",
+  "group": "옛 성경 말",
+  "ko": "뿌리를 내리다",
+  "vi": "bén rễ",
+  "alts": [
+   {
+    "vi": "đâm rễ"
+   },
+   {
+    "vi": "châm rễ"
+   }
+  ],
+  "status": "검토",
+  "note": "성경 두 곳의 글자가 달라 본문 글에서는 bén rễ로 통일.",
+  "note_vi": "Kinh Thánh 1934 viết “châm rễ” (Cô-lô-se 2:7), “đâm rễ” (Ê-phê-sô 3:17). Trong bài viết chúng tôi dùng “bén rễ”. Ba cách này có gây rối không?",
+  "example_vi": "Xin cho lời nói và lựa chọn của con hôm nay đến từ đời sống bén rễ trong Ngài.",
+  "example_ref": "1/3 청소년"
+ },
+ {
+  "id": "e22",
+  "group": "옛 성경 말",
+  "ko": "징계",
+  "vi": "sửa phạt",
+  "alts": [
+   {
+    "vi": "kỷ luật"
+   },
+   {
+    "vi": "dạy dỗ"
+   }
+  ],
+  "status": "검토",
+  "note": "너무 무겁게 들리는지.",
+  "note_vi": "Từ này nghe có quá nặng với các em không?",
+  "example_vi": "Câu 5 so sánh tay Chúa với người cha sửa phạt con mình.",
+  "example_ref": "2/26 청소년"
+ },
+ {
+  "id": "e23",
+  "group": "옛 성경 말",
+  "ko": "근심·미워하심",
+  "vi": "gớm ghiếc",
+  "alts": [
+   {
+    "vi": "đau buồn"
+   },
+   {
+    "vi": "chán ghét"
+   }
+  ],
+  "status": "검토",
+  "note": "시 95:10. 한국어 ‘근심’과 어감이 달라 풀이를 봐 주셔야 함.",
+  "note_vi": "Thi-thiên 95:10 dùng “gớm ghiếc”. Phần giải thích có giúp hiểu đúng lòng Chúa không?",
+  "example_vi": "C Chúa gớm ghiếc thế hệ ấy trong bốn mươi năm.",
+  "example_ref": "2/21 청소년"
+ },
+ {
+  "id": "e24",
+  "group": "옛 성경 말",
+  "ko": "권세",
+  "vi": "quyền phép",
+  "alts": [
+   {
+    "vi": "quyền năng"
+   },
+   {
+    "vi": "uy quyền"
+   }
+  ],
+  "status": "검토",
+  "note": "마술처럼 들리는지.",
+  "note_vi": "Các em có hiểu đúng không, hay sẽ nghĩ đến phép thuật?",
+  "example_vi": "Đây “là quyền phép của Đức Chúa Trời để cứu mọi kẻ tin” (Rô-ma 1:16).",
+  "example_ref": "1/4 청소년"
+ },
+ {
+  "id": "e25",
+  "group": "옛 성경 말",
+  "ko": "창조주",
+  "vi": "Đấng Tạo Hóa",
+  "alts": [
+   {
+    "vi": "Đấng Dựng Nên"
+   },
+   {
+    "vi": "Đấng tạo ra muôn vật"
+   }
+  ],
+  "status": "검토",
+  "note": "표기와 부르는 말이 맞는지.",
+  "note_vi": "Cách viết và cách gọi này có phù hợp không?",
+  "example_vi": "Chưa giải nghĩa hết các hình ảnh, chúng ta vẫn có thể thờ lạy Đấng Tạo Hóa.",
+  "example_ref": "1/15 청년"
+ },
+ {
+  "id": "e26",
+  "group": "말투·부르는 말",
+  "ko": "독자를 부르는 말",
+  "vi": "bạn · chúng ta",
+  "alts": [
+   {
+    "vi": "các em"
+   },
+   {
+    "vi": "các bạn"
+   }
+  ],
+  "status": "검토",
+  "note": "두 연령의 호칭이 알맞은지, 청년에게 유치하지 않은지.",
+  "note_vi": "Thanh thiếu niên và Thanh niên đều dùng “bạn” và “chúng ta”. Có đúng tuổi, đủ thân thiện mà không trẻ con không?",
+  "example_vi": "Hôm nay, bạn muốn ngợi khen Chúa bằng lời nào hay bài hát nào?",
+  "example_ref": "1/5 청소년"
+ },
+ {
+  "id": "e27",
+  "group": "말투·부르는 말",
+  "ko": "사마리아 여자",
+  "vi": "người đàn bà Sa-ma-ri · bà",
+  "alts": [
+   {
+    "vi": "người phụ nữ Sa-ma-ri · chị"
+   }
+  ],
+  "status": "검토",
+  "note": "오늘 말로는 phụ nữ가 더 정중할 수 있음.",
+  "note_vi": "Kinh Thánh 1934 dùng “người đàn bà”. Trong bài viết có nên đổi thành “người phụ nữ” không? Gọi “bà” có ổn không?",
+  "example_vi": "Khi người đàn bà nói mình đang chờ Đấng Mê-si, Đức Chúa Jêsus nói chính Ngài là Đấng ấy.",
+  "example_ref": "1/17 청소년"
+ },
+ {
+  "id": "e28",
+  "group": "말투·부르는 말",
+  "ko": "따옴표",
+  "vi": "‘…’ và “…”",
+  "alts": [
+   {
+    "vi": "chỉ dùng “…”"
+   }
+  ],
+  "status": "검토",
+  "note": "성경 인용은 큰따옴표, 일반 말·생각은 작은따옴표.",
+  "note_vi": "“…” dùng cho lời Kinh Thánh, ‘…’ dùng cho lời nói hay ý nghĩ thường. Người đọc có thấy lạ không?",
+  "example_vi": "Vậy cũng đừng nói: ‘Chỉ cần trong lòng, khỏi nhóm lại, khỏi kiêng ăn.’ Đừng lo ai thấy được lòng mình.",
+  "example_ref": "2/10 청소년"
+ }
+]
