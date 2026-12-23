@@ -881,7 +881,7 @@ const doneText = n => { const v = DONE[n.id] || '', m = /^(\d+\/\d+)\s*반영함
 const doneTag = n => DONE[n.id] ? el('span', { class: isDone(n) ? 'dtag' : 'dtag part', text: (isDone(n) ? '✓ ' : '') + doneText(n) }) : null;
 
 // 검수 기록은 구글 시트(Apps Script 웹 앱)에 모은다. claude.ai 안에서는 외부 주소에 쓸 수 없어 GitHub 주소로 안내한다.
-const SHEET_URL = '';
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbzybAnSvpi1ORW1ycT7_eSYzrVzsSQBxzal_C9oUVX0z3eSGsrZhs7aSlKSfgT0mB8Jnw/exec';
 const PUBLIC_URL = 'https://fastkorea12-png.github.io/bibletree-print-review-2701-vi/';
 let OFFLINE = null, loaded = false, loadErr = false;
 let book = BOOKS[0], idx = 2, notes = [], termNotes = [], thumbFilter = 'all', revFilter = 'all';
