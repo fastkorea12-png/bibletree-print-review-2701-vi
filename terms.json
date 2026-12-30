@@ -152,19 +152,19 @@
   "id": "e09",
   "group": "교회 용어",
   "ko": "주현절",
-  "vi": "Lễ Hiển Linh",
+  "vi": "Lễ Chúa bày tỏ chính Ngài",
   "alts": [
    {
-    "vi": "Lễ Chúa Hiển Linh"
+    "vi": "Lễ Hiển Linh"
    },
    {
-    "vi": "Lễ Ba Vua"
+    "vi": "Lễ Chúa Hiển Linh"
    }
   ],
   "status": "검토",
-  "note": "베트남 개신교회에서 쓰는 이름인지.",
-  "note_vi": "Hội Thánh Tin Lành Việt Nam có dùng tên này không? Tên nào quen thuộc hơn?",
-  "example_vi": "Hôm nay là Lễ Hiển Linh.",
+  "note": "12/28 의견에 따라 “Lễ Hiển Linh”에서 바꿈.",
+  "note_vi": "Đã đổi từ “Lễ Hiển Linh” theo góp ý ngày 28/12. Tên này có dễ hiểu không?",
+  "example_vi": "Hôm nay là Lễ Chúa bày tỏ chính Ngài.",
   "example_ref": "1/6 청소년"
  },
  {

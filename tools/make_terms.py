@@ -14,7 +14,7 @@ T = [
  (A,'생활','đời sống',['cuộc sống','sinh hoạt hằng ngày'],'Trong sách này “đời sống” và “cuộc sống”, từ nào gần với lời nói của các em hơn?','또래 말에 더 가까운 쪽.','đời sống'),
  (A,'광야 세대','thế hệ ở đồng vắng',['dân Y-sơ-ra-ên trong sa mạc'],'Các em có hiểu “đồng vắng” là nơi hoang vắng, sa mạc không?','‘광야’가 통하는지.','ở đồng vắng'),
  (A,'자기를 살피다','tự xét',['xem lại chính mình','xét lại lòng mình'],'Lấy từ I Cô-rinh-tô 11:28. Trong phần giải thích có cần đổi sang cách nói dễ hơn không?','고전 11:28의 표현. 해설에서는 더 쉬운 말이 나은지.','tự xét'),
- (B,'주현절','Lễ Hiển Linh',['Lễ Chúa Hiển Linh','Lễ Ba Vua'],'Hội Thánh Tin Lành Việt Nam có dùng tên này không? Tên nào quen thuộc hơn?','베트남 개신교회에서 쓰는 이름인지.','Lễ Hiển Linh'),
+ (B,'주현절','Lễ Chúa bày tỏ chính Ngài',['Lễ Hiển Linh','Lễ Chúa Hiển Linh'],'Đã đổi từ “Lễ Hiển Linh” theo góp ý ngày 28/12. Tên này có dễ hiểu không?','12/28 의견에 따라 “Lễ Hiển Linh”에서 바꿈.','Lễ Chúa bày tỏ chính Ngài'),
  (B,'재의 수요일','Thứ Tư Lễ Tro',['Thứ Tư Tro'],'Tên này có quen thuộc với Hội Thánh Tin Lành không? Có cần giải thích thêm không?','가톨릭 용어로만 들리는지.','Thứ Tư Lễ Tro'),
  (B,'사순절','Mùa Chay',['Mùa Thương Khó'],'Trong Hội Thánh Tin Lành, “Mùa Chay” hay “Mùa Thương Khó” phù hợp hơn?','개신교에서 자연스러운 이름.','Mùa Chay'),
  (B,'성찬','Tiệc Thánh',['bàn tiệc của Chúa','Lễ Tiệc Thánh'],'Sách dùng “Tiệc Thánh” cho thánh lễ và “bàn tiệc của Chúa” cho hình ảnh bàn ăn. Có gây nhầm không?','두 표현을 구별해 쓴 것이 헷갈리지 않는지.','Tiệc Thánh'),

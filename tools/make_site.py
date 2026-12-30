@@ -1,5 +1,5 @@
 """베트남어 1–2월판 검수 그림·data.json. 사용: python3 -I tools/make_site.py . _tmp/pages   (원고·PDF는 읽기만)"""
-import hashlib, json, os, re, subprocess, sys, unicodedata
+import hashlib, json, os, re, shutil, subprocess, sys, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from PIL import Image
@@ -39,10 +39,16 @@ def book(b):
             it.update(date=f"{d['m']}/{d['d']}", wd=d['wd'], title=d['title'], ko=ko_title(d['m'], d['d'], age), theme=d['theme'], ref=d['ref'])
         items.append(it)
     sprite.save(out / 'thumbs.jpg', quality=78, optimize=True)
-    subprocess.run(['pdftoppm', '-r', '150', '-png', '-singlefile', str(PDF / f'표지/BibleTree_2027_01-02_{name}_VI_Spread_A5_spine6.17mm_bleed2mm.pdf'), str(TMP / f'cover_{code}')], check=True)
+    subprocess.run(['pdftoppm', '-r', '150', '-png', '-singlefile', str(PDF / f'표지/BibleTree_2027_01-02_{name}_VI_Spread_A5_spine6.26mm_bleed2mm.pdf'), str(TMP / f'cover_{code}')], check=True)
     c = Image.open(TMP / f'cover_{code}.png').convert('RGB'); m = round(2 / 25.4 * 150); c = c.crop((m, m, c.width - m, c.height - m))
     c.save(out / 'cover.jpg', quality=84, optimize=True, progressive=True)
-    return {'code': code, 'age': age, 'vage': vage, 'paper': 'A5', 'pw': pw, 'ph': ph, 'tw': tw, 'th': th, 'cols': cols, 'spreads': items, 'cw': c.width, 'ch': c.height, 'pdfSha256': sha}
+    # 내려받기용 PDF(본문 재단 크기, 펼침 표지)
+    pdfs = []; (S / 'pdf').mkdir(exist_ok=True)
+    for kind, f in (('body', pdf), ('cover', PDF / f'표지/BibleTree_2027_01-02_{name}_VI_Spread_A5_spine6.26mm_bleed2mm.pdf')):
+        shutil.copyfile(f, S / 'pdf' / f.name); raw = f.read_bytes()
+        pdfs.append({'kind': kind, 'file': f.name, 'bytes': len(raw), 'sha256': hashlib.sha256(raw).hexdigest()})
+    ver = hashlib.sha256(''.join(x['sha256'] for x in pdfs).encode()).hexdigest()[:10]  # 그림 주소 뒤에 붙여 옛 그림이 남지 않게
+    return {'ver': ver, 'pdfs': pdfs, 'code': code, 'age': age, 'vage': vage, 'paper': 'A5', 'pw': pw, 'ph': ph, 'tw': tw, 'th': th, 'cols': cols, 'spreads': items, 'cw': c.width, 'ch': c.height, 'pdfSha256': sha}
 
 if __name__ == '__main__':
     TMP.mkdir(parents=True, exist_ok=True)

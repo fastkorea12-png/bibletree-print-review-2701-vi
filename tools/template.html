@@ -102,6 +102,8 @@ section { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; scrol
 .meter b { background: var(--ok); }
 .meter s { background: var(--proof); }
 .ov .m { font-size: 12.5px; color: var(--muted); }
+.pdfs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.pdfs a { color: inherit; text-decoration: none; }
 
 /* cover */
 .cover { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 28px; align-items: start; }
@@ -414,6 +416,7 @@ table.terms tr.tact td { padding-top: 0; }
   <section id="overview" aria-labelledby="ov-h">
     <div class="head"><span class="eyebrow" data-i="ovEye"></span><h2 id="ov-h" data-i="ovH"></h2><p data-i="ovP"></p></div>
     <div class="ov" id="ov"></div>
+    <div class="pdfs" id="ov-pdf"></div>
   </section>
 
   <section id="cover" aria-labelledby="cv-h">
@@ -505,8 +508,8 @@ table.terms tr.tact td { padding-top: 0; }
 const DATA = /*DATA*/;
 const BOOKS = DATA.books;
 const BOOK_INFO = {
-  vi2701_teen:  { ko: 'teen',  color: '#1e9a82', size: 'A5 148×210', work: '152×214', cover: '302.17×210', coverWork: '306.17×214' },
-  vi2701_young: { ko: 'young', color: '#2c4a7a', size: 'A5 148×210', work: '152×214', cover: '302.17×210', coverWork: '306.17×214' },
+  vi2701_teen:  { ko: 'teen',  color: '#1e9a82', size: 'A5 148×210', work: '152×214', cover: '302.26×210', coverWork: '306.26×214' },
+  vi2701_young: { ko: 'young', color: '#2c4a7a', size: 'A5 148×210', work: '152×214', cover: '302.26×210', coverWork: '306.26×214' },
 };
 // 한국어판 검수 사이트(같은 책·같은 펼침 번호의 그림을 그대로 불러옴, 복사하지 않음)
 const KO_SITE = 'https://bibletree-review-2701.pages.dev/';
@@ -546,8 +549,9 @@ const I18N = {
     pendNote: 'Trên trình duyệt này có {n} nhận xét chưa gửi đến nơi lưu chung.', pendBtn: 'Gửi các nhận xét này', pendDone: 'Đã gửi {n} nhận xét.', pendFail: 'Còn {n} nhận xét chưa gửi được. Xin bấm lại.',
     // tổng quan
     ovEye: 'Hai cuốn trong một trang · Tiếng Việt',
-    ovH: 'Bản dàn trang tiếng Việt · 23/12',
-    ovP: 'Cùng khổ, cùng 124 trang và cấu trúc trang đôi như bản tiếng Hàn · Tràn lề 2mm mỗi cạnh · Gáy 6,17mm (chờ nhà in xác nhận) · CMYK',
+    ovH: 'Bản dàn trang tiếng Việt · đã sửa 30/12',
+    ovP: 'Cùng khổ, cùng 124 trang và cấu trúc trang đôi như bản tiếng Hàn · Tràn lề 2mm mỗi cạnh · Gáy 6,26mm · CMYK',
+    dlBody: 'Tải PDF ruột sách · {name} ({mb}MB)', dlCover: 'Tải PDF bìa · {name} ({mb}MB)',
     dtBody: 'Ruột sách', ddBody: '{size} · 124 trang', dtWork: 'Khổ làm việc', dtCover: 'Bìa trải',
     ovMeter: 'Đã duyệt/đã sửa {ok} · Cần sửa {fix} · Còn lại {left} / {days} trang đôi',
     ovDone: ' · Đã sửa {n} ý kiến',
@@ -556,11 +560,11 @@ const I18N = {
     cvH: 'Thiết kế bìa',
     cvP: 'Bìa sau · gáy · bìa trước trải ra (theo đường cắt, không gồm tràn lề)',
     cvAlt: 'Bìa trải của cuốn {name}: bìa sau, gáy, bìa trước',
-    capBack: '← Bìa sau', capSpine: 'Gáy 6,17mm (đường chấm)', capFront: 'Bìa trước →',
+    capBack: '← Bìa sau', capSpine: 'Gáy 6,26mm (đường chấm)', capFront: 'Bìa trước →',
     tagDraft: 'Bản nháp · cần xác nhận',
     specTrim: 'Cắt thành phẩm (trải)', specWork: 'Khổ làm việc (gồm tràn lề)', specSpine: 'Gáy', specBleed: 'Tràn lề', specBleedV: '2mm mỗi cạnh',
     specColor: 'Màu', specColorV: 'CMYK · QR một màu đen', specImg: 'Hình ảnh',
-    coverNotes: { teen: [['Hình bìa trước', 'Cùng hình với bản tiếng Hàn đã được duyệt (phương án A): cây bén rễ trong tuyết.'], ['Chữ', 'BIBLE TREE / 2027 / 1·2 và dải tên lứa tuổi. Phông Be Vietnam Pro (có đủ dấu tiếng Việt).'], ['Bìa sau', 'Lời Chúa Cô-lô-se 2:7, Kinh Thánh bản Truyền Thống 1934. Mã QR dẫn đến web Bible Tree tiếng Việt.'], ['Gáy sách và độ nét hình', 'Độ dày gáy 6,17mm và độ nét hình còn chờ nhà in xác nhận.', true]], young: [['Hình bìa trước', 'Cùng hình với bản tiếng Hàn đã được duyệt (phương án A): cây bén rễ trong tuyết.'], ['Chữ', 'BIBLE TREE / 2027 / 1·2 và dải tên lứa tuổi. Phông Be Vietnam Pro (có đủ dấu tiếng Việt).'], ['Bìa sau', 'Lời Chúa Cô-lô-se 2:7, Kinh Thánh bản Truyền Thống 1934. Mã QR dẫn đến web Bible Tree tiếng Việt.'], ['Gáy sách và độ nét hình', 'Độ dày gáy 6,17mm và độ nét hình còn chờ nhà in xác nhận.', true]] },
+    coverNotes: { teen: [['Hình bìa trước', 'Cùng hình với bản tiếng Hàn đã được duyệt (phương án A): cây bén rễ trong tuyết.'], ['Chữ', 'BIBLE TREE / 2027 / 1·2 và dải tên lứa tuổi. Phông Be Vietnam Pro (có đủ dấu tiếng Việt).'], ['Bìa sau', 'Lời Chúa Cô-lô-se 2:7, Kinh Thánh bản Truyền Thống 1934. Mã QR dẫn đến web Bible Tree tiếng Việt.'], ['Gáy sách và độ nét hình', 'Gáy 6,26mm, hình đã làm nét hơn. Giống bản in tiếng Hàn đã chốt.']], young: [['Hình bìa trước', 'Cùng hình với bản tiếng Hàn đã được duyệt (phương án A): cây bén rễ trong tuyết.'], ['Chữ', 'BIBLE TREE / 2027 / 1·2 và dải tên lứa tuổi. Phông Be Vietnam Pro (có đủ dấu tiếng Việt).'], ['Bìa sau', 'Lời Chúa Cô-lô-se 2:7, Kinh Thánh bản Truyền Thống 1934. Mã QR dẫn đến web Bible Tree tiếng Việt.'], ['Gáy sách và độ nét hình', 'Gáy 6,26mm, hình đã làm nét hơn. Giống bản in tiếng Hàn đã chốt.']] },
     // nội dung
     ctEye: 'Nội dung', ctH: '124 trang được sắp xếp như sau',
     ctSub: '{name} · {size}mm · mỗi ngày 2 trang',
@@ -708,8 +712,9 @@ const I18N = {
     copyBtn: '의견 복사', copied: '의견 {n}건을 복사했어요.', copyNone: '복사할 의견이 아직 없어요.', copyFail: '복사하지 못했어요. 아래 글을 직접 골라 복사해 주세요.',
     pendNote: '이 브라우저에 공동 저장소로 보내지 않은 의견 {n}건이 있어요.', pendBtn: '이 의견 보내기', pendDone: '의견 {n}건을 보냈어요.', pendFail: '{n}건은 보내지 못했어요. 다시 눌러 주세요.',
     ovEye: '두 권 한눈에 · Tiếng Việt',
-    ovH: '베트남어판 조판본 · 12월 23일',
-    ovP: '한국어판과 같은 판형·124면·펼침 구조 · 도련 사방 2mm · 책등 6.17mm(인쇄소 확인 전) · CMYK',
+    ovH: '베트남어판 조판본 · 12월 30일 수정판',
+    ovP: '한국어판과 같은 판형·124면·펼침 구조 · 도련 사방 2mm · 책등 6.26mm · CMYK',
+    dlBody: '본문 PDF 내려받기 · {name} ({mb}MB)', dlCover: '표지 PDF 내려받기 · {name} ({mb}MB)',
     dtBody: '본문', ddBody: '{size} · 124면', dtWork: '작업 크기', dtCover: '표지 펼침',
     ovMeter: '확인·반영 {ok} · 수정 필요 {fix} · 남은 곳 {left} / {days}펼침',
     ovDone: ' · 의견 {n}건 반영함',
@@ -717,11 +722,11 @@ const I18N = {
     cvH: '표지 디자인',
     cvP: '뒤표지 · 책등 · 앞표지 펼침 (재단선 기준, 도련 제외)',
     cvAlt: '{name} 펼침 표지: 뒤표지, 책등, 앞표지',
-    capBack: '← 뒤표지', capSpine: '책등 6.17mm (점선)', capFront: '앞표지 →',
+    capBack: '← 뒤표지', capSpine: '책등 6.26mm (점선)', capFront: '앞표지 →',
     tagDraft: '시안 · 확인 필요',
     specTrim: '재단 (펼침)', specWork: '작업 (도련 포함)', specSpine: '책등', specBleed: '도련', specBleedV: '사방 2mm',
     specColor: '색', specColorV: 'CMYK · QR 검정 한 색', specImg: '그림',
-    coverNotes: { teen: [['앞표지 그림', '승인된 한국어판 A안과 같은 그림: 눈 속에 뿌리내린 나무.'], ['글자', 'BIBLE TREE / 2027 / 1·2와 연령 띠. 글꼴 Be Vietnam Pro(베트남어 부호 지원).'], ['뒤표지', '골로새서 2:7, 1934 전통역. QR은 베트남어 바이블트리 웹으로 연결.'], ['책등·그림 해상도', '책등 6.17mm와 그림 해상도는 인쇄소 확인 전입니다.', true]], young: [['앞표지 그림', '승인된 한국어판 A안과 같은 그림: 눈 속에 뿌리내린 나무.'], ['글자', 'BIBLE TREE / 2027 / 1·2와 연령 띠. 글꼴 Be Vietnam Pro(베트남어 부호 지원).'], ['뒤표지', '골로새서 2:7, 1934 전통역. QR은 베트남어 바이블트리 웹으로 연결.'], ['책등·그림 해상도', '책등 6.17mm와 그림 해상도는 인쇄소 확인 전입니다.', true]] },
+    coverNotes: { teen: [['앞표지 그림', '승인된 한국어판 A안과 같은 그림: 눈 속에 뿌리내린 나무.'], ['글자', 'BIBLE TREE / 2027 / 1·2와 연령 띠. 글꼴 Be Vietnam Pro(베트남어 부호 지원).'], ['뒤표지', '골로새서 2:7, 1934 전통역. QR은 베트남어 바이블트리 웹으로 연결.'], ['책등·그림 해상도', '책등 6.26mm, 선명해진 그림. 한국어판 인쇄 확정안과 같습니다.']], young: [['앞표지 그림', '승인된 한국어판 A안과 같은 그림: 눈 속에 뿌리내린 나무.'], ['글자', 'BIBLE TREE / 2027 / 1·2와 연령 띠. 글꼴 Be Vietnam Pro(베트남어 부호 지원).'], ['뒤표지', '골로새서 2:7, 1934 전통역. QR은 베트남어 바이블트리 웹으로 연결.'], ['책등·그림 해상도', '책등 6.26mm, 선명해진 그림. 한국어판 인쇄 확정안과 같습니다.']] },
     ctEye: '내용', ctH: '124면은 이렇게 짜여 있어요',
     ctSub: '{name} · {size}mm · 하루 2면',
     pbFront: '앞 3면', pbDays: '59일 × 2면 = 118면 (1/1 – 2/28)', pbBack: '뒤 3면',
@@ -918,6 +923,7 @@ function statusOf(code, i) {
 function renderBooks() {
   const box = $('books'); box.replaceChildren();
   const ov = $('ov'); ov.replaceChildren();
+  $('ov-pdf').replaceChildren(...BOOKS.flatMap(b => b.pdfs.map(f => el('a', { class: 'btn', href: `pdf/${f.file}?v=${b.ver}`, download: f.file, text: t(f.kind === 'cover' ? 'dlCover' : 'dlBody', { name: bookName(b), mb: (f.bytes / 1e6).toFixed(1) }) }))));
   for (const b of BOOKS) {
     const info = BOOK_INFO[b.code];
     box.append(el('button', { 'aria-pressed': String(b === book), style: `--c:${info.color}`, onclick: () => setBook(b) }, el('i'), el('span', { class: 'vi', text: b.vage }), VI() ? null : el('small', { text: b.age }), el('small', { text: b.paper })));
@@ -936,16 +942,16 @@ function renderBooks() {
 function renderCover() {
   const info = BOOK_INFO[book.code];
   $('cv-eye').textContent = t('cvEye', { name: bookName(book) });
-  const pic = $('cv-pic'); pic.src = `img/${book.code}/cover.jpg`; pic.alt = t('cvAlt', { name: bookName(book) });
+  const pic = $('cv-pic'); pic.src = `img/${book.code}/cover.jpg?v=${book.ver}`; pic.alt = t('cvAlt', { name: bookName(book) });
   pic.width = book.cw; pic.height = book.ch;
-  const w = book.paper === 'A4' ? 210 : 148, total = 2 * w + 6.17;
-  const sp = $('cv-spine'); sp.style.left = (w / total * 100) + '%'; sp.style.width = (6.17 / total * 100) + '%';
+  const w = book.paper === 'A4' ? 210 : 148, total = 2 * w + 6.26;
+  const sp = $('cv-spine'); sp.style.left = (w / total * 100) + '%'; sp.style.width = (6.26 / total * 100) + '%';
   const list = $('cv-notes'); list.replaceChildren();
   for (const [h, p, tag] of t('coverNotes')[kind(book)]) {
     list.append(el('div', {}, el('h3', {}, h, tag ? el('span', { class: 'tag', text: t('tagDraft') }) : null), el('p', { text: p })));
   }
   const specs = $('cv-specs'); specs.replaceChildren();
-  for (const [k, v] of [[t('specTrim'), `${info.cover}mm`], [t('specWork'), `${info.coverWork}mm`], [t('specSpine'), VI() ? '6,17mm' : '6.17mm'], [t('specBleed'), t('specBleedV')], [t('specColor'), t('specColorV')], [t('specImg'), VI() ? 'khoảng 180ppi · bản để duyệt' : '약 180ppi · 검수용']]) {
+  for (const [k, v] of [[t('specTrim'), `${info.cover}mm`], [t('specWork'), `${info.coverWork}mm`], [t('specSpine'), VI() ? '6,26mm' : '6.26mm'], [t('specBleed'), t('specBleedV')], [t('specColor'), t('specColorV')], [t('specImg'), VI() ? '300ppi · đã làm nét' : '300ppi · 선명화']]) {
     specs.append(el('div', {}, el('span', { text: k }), el('b', { text: v })));
   }
 }
@@ -985,7 +991,7 @@ function show(i, scroll) {
   idx = Math.max(0, Math.min(book.spreads.length - 1, i));
   const s = book.spreads[idx];
   const img = $('v-img');
-  img.src = `img/${book.code}/s${String(idx).padStart(2, '0')}.jpg`;
+  img.src = `img/${book.code}/s${String(idx).padStart(2, '0')}.jpg?v=${book.ver}`;
   img.width = book.pw * 2; img.height = book.ph;
   img.alt = t('spreadAlt', { name: bookName(book), p: s.pages.join('–') });
   $('v-title').replaceChildren(...[el('span', { class: 'vi', text: spreadTitle(s) }), s.ko && !VI() ? el('span', { class: 'ko-sub', 'data-tag': t('koTag'), text: s.ko }) : null].filter(Boolean));
@@ -993,7 +999,7 @@ function show(i, scroll) {
   $('v-jump').value = String(idx);
   $('v-prev').disabled = idx === 0; $('v-next').disabled = idx === book.spreads.length - 1;
   $('p-pages').textContent = t('pPages', { name: bookName(book), p: s.pages.join('–') });
-  const nx = book.spreads[idx + 1]; if (nx) { const p = new Image(); p.src = `img/${book.code}/s${String(idx + 1).padStart(2, '0')}.jpg`; }
+  const nx = book.spreads[idx + 1]; if (nx) { const p = new Image(); p.src = `img/${book.code}/s${String(idx + 1).padStart(2, '0')}.jpg?v=${book.ver}`; }
   renderKo();
   renderThread(); renderConfirm(); markThumbs(); if (!$('cmp').hidden) renderCmp();
   if (scroll) document.querySelector('#read .stage').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
@@ -1077,7 +1083,7 @@ function renderCmp() {
     else if (names.length) pill = el('span', { class: 'cmp-st st-ok', text: `✓ ${names.join(', ')}`, title: t('okBy', { names: names.join(', ') }) });
     else pill = el('span', { class: 'cmp-st todo', text: loaded ? t('pillTodo') : t('loadingShort') });
     const open = () => { closeCmp(false); setBook(b, j); };
-    const img = el('img', { src: `img/${b.code}/s${String(j).padStart(2, '0')}.jpg`, alt: t('spreadAlt', { name: bookName(b), p: sp.pages.join('–') }), width: String(b.pw * 2), height: String(b.ph), loading: 'lazy' });
+    const img = el('img', { src: `img/${b.code}/s${String(j).padStart(2, '0')}.jpg?v=${b.ver}`, alt: t('spreadAlt', { name: bookName(b), p: sp.pages.join('–') }), width: String(b.pw * 2), height: String(b.ph), loading: 'lazy' });
     const card = el('article', { class: 'cmp-card', style: `--c:${BOOK_INFO[b.code].color}`, 'aria-current': String(b === book), 'aria-label': bookName(b) },
       el('div', { class: 'cmp-head' }, el('span', { class: 'bk' }, el('i'), bookName(b)), el('span', { class: 'tt vi', title: VI() ? '' : sp.ko || '', text: sp.date ? `${sp.title}${sp.ko && !VI() ? ` · ${sp.ko}` : ''}` : t('pagesLabel', { p: sp.pages.join('–'), label: LABEL(sp.label) }) }), pill),
       el('button', { type: 'button', class: 'cmp-open', 'aria-label': t('cardOpenAria', { name: bookName(b), title: spreadTitle(sp) }), onclick: open }, img));
@@ -1213,7 +1219,7 @@ function renderThumbs() {
     if (thumbFilter === 'todo' && (st.ok || st.fix || st.done)) return;
     if (thumbFilter === 'done' && !st.done) return;
     const col = i % book.cols, row = Math.floor(i / book.cols);
-    const pic = el('span', { class: 'pic', style: `--ar:${book.tw}/${book.th};background-image:url(img/${book.code}/thumbs.jpg);background-size:${book.cols * 100}% ${rows * 100}%;background-position:${col / (book.cols - 1) * 100}% ${rows > 1 ? row / (rows - 1) * 100 : 0}%` });
+    const pic = el('span', { class: 'pic', style: `--ar:${book.tw}/${book.th};background-image:url(img/${book.code}/thumbs.jpg?v=${book.ver});background-size:${book.cols * 100}% ${rows * 100}%;background-position:${col / (book.cols - 1) * 100}% ${rows > 1 ? row / (rows - 1) * 100 : 0}%` });
     const marks = el('span', { class: 'marks' });
     if (st.fix) marks.append(el('i', { class: 'f', text: t('mFix', { n: st.fix }) }));
     else if (st.done) marks.append(el('i', { class: 'r', text: t('mDone', { n: st.done }) }));

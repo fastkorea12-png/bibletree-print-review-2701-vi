@@ -8,6 +8,7 @@ with P() as p:
         c=b.new_context(viewport={'width':w,'height':900},permissions=['clipboard-read','clipboard-write']); g=c.new_page(); er=[]; ext=[]
         g.on('pageerror',lambda e:er.append(str(e))); g.on('console',lambda m:er.append(m.text) if m.type=='error' else None)
         g.on('request',lambda r:ext.append(r.url) if 'script.google' in r.url else None)
+        g.route('**/*',lambda r:r.abort() if r.request.method=='POST' else r.continue_())  # 실제 시트에 쓰지 않는다
         g.goto(U); assert g.evaluate("document.documentElement.lang")=='vi'
         g.fill('#g-name','Kiểm tra'); g.click('#g-form button[type=submit]')
         assert g.locator('#ask-list li').count()==5
